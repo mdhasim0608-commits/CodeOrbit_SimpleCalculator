@@ -1,37 +1,36 @@
-# 
-# Simple Calculator Web App
 
-## Internship
-CodeOrbit Tech – Web Development Internship
+# Smart Calculator
 
-## Task
-Task 3 – Simple Calculator Web App
-
-## Project Description
-This project is a simple and responsive calculator
-developed using HTML, CSS, and JavaScript.
-
-It performs basic arithmetic operations such as
-addition, subtraction, multiplication, and division.
+A simple, responsive Smart Calculator Web App developed as part of my CodeOrbit Tech Web Development Internship, Task 3.
 
 ## Features
-- Addition, subtraction, multiplication, and division
+
+- Addition, subtraction, multiplication and division
 - Percentage calculation
-- Delete and clear buttons
-- Keyboard support
-- Responsive design
-- Calculation history
-- Division-by-zero error handling
+- Clear and delete functions
+- Keyboard input support
+- Recent calculation history
+- Friendly user interface
+- Error handling for invalid calculations and division by zero
+- Responsive design for different screen sizes
 
 ## Technologies Used
+
 - HTML
 - CSS
 - JavaScript
 
 ## How to Run
+
 1. Download or clone this repository.
-2. Open the project folder in VS Code.
-3. Open index.html in a browser.
+2. Open the project folder.
+3. Open `index.html` in your web browser.
+
+## GitHub Repository
+
+Add your GitHub repository link here.
 
 ## Internship
-CodeOrbit Tech – 1 Month Web Development Internship
+
+CodeOrbit Tech — Web Development Internship
+Batch 4 | Task 3: Smart Calculator

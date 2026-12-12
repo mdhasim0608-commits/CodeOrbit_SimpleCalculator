@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohammed Hasim | Portfolio</title>
+    <title>Mohammed Hasim | Personal Portfolio</title>
+    <meta name="description" content="The personal portfolio of Mohammed Hasim, an Artificial Intelligence and Data Science student.">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -13,7 +14,7 @@
     <!-- Navigation -->
     <header>
         <nav class="navbar">
-            <div class="logo">MH.</div>
+            <a href="#home" class="logo">MH.</a>
 
             <div class="nav-links">
                 <a href="#home">Home</a>
@@ -25,214 +26,285 @@
                 <a href="#contact">Contact</a>
             </div>
 
-            <button id="theme-toggle" type="button" aria-label="Toggle theme">
-                🌙
+            <button id="theme-toggle" class="theme-toggle" aria-label="Switch colour theme">
+                ☀️ Light Mode
             </button>
         </nav>
     </header>
 
-    <!-- Home -->
-    <section id="home">
-        <div class="home-content">
-            <p class="section-label">WELCOME TO MY PORTFOLIO</p>
+    <main>
 
-            <h1>Hello, I'm</h1>
-            <h1>Mohammed Hasim</h1>
+        <!-- Home -->
+        <section id="home" class="hero">
+            <div class="hero-content">
 
-            <h2>AI &amp; Data Science Student</h2>
+                <p class="greeting">HELLO, WELCOME TO MY PORTFOLIO</p>
 
-            <p>
-                I'm a curious and creative student passionate about
-                technology, programming, and exploring new ideas.
-                I enjoy learning new skills, solving problems, and
-                building projects that turn ideas into reality.
-            </p>
+                <h1>Hi, I'm <span>Mohammed Hasim</span></h1>
 
-            <a href="#projects" class="btn">Explore My Portfolio</a>
-        </div>
-    </section>
+                <h2>Artificial Intelligence & Data Science Student</h2>
 
-    <!-- About -->
-    <section id="about">
-        <p class="section-label">GET TO KNOW ME</p>
-        <h2>About Me</h2>
-
-        <p>
-            I'm a second-year B.Tech Artificial Intelligence and
-            Data Science student at Aalim Muhammed Salegh College
-            of Engineering.
-        </p>
-
-        <p>
-            I'm interested in Artificial Intelligence, Data Science,
-            Machine Learning, Software Development, and Web Development.
-            I enjoy experimenting with technology, developing creative
-            ideas, and improving my problem-solving abilities.
-        </p>
-
-        <p>
-            My goal is to keep learning, gain practical experience,
-            and build useful solutions for real-world problems.
-        </p>
-    </section>
-
-    <!-- Education -->
-    <section id="education">
-        <p class="section-label">MY ACADEMIC JOURNEY</p>
-        <h2>Education</h2>
-
-        <div class="project-card">
-            <h3>B.Tech – Artificial Intelligence and Data Science</h3>
-            <p>Aalim Muhammed Salegh College of Engineering</p>
-            <p>Currently pursuing 2nd Year</p>
-            <p>Expected Graduation: 2029</p>
-        </div>
-    </section>
-
-    <!-- Experience -->
-    <section id="experience">
-        <p class="section-label">MY EXPERIENCE</p>
-        <h2>Experience</h2>
-
-        <div class="project-card">
-            <h3>Web Development Intern</h3>
-            <p>CodeOrbit Tech | December 2026</p>
-            <p>
-                Working on practical web development tasks using
-                HTML, CSS, and JavaScript while developing my
-                technical and problem-solving skills.
-            </p>
-        </div>
-
-        <div class="project-card">
-            <h3>Design &amp; Advertising Assistant (Part-Time)</h3>
-            <p>Healthcare Clinic</p>
-            <p>
-                Created Canva designs and promotional advertisements.
-                Used AI-assisted ideas and creative content to support
-                marketing and promotional activities.
-            </p>
-        </div>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills">
-        <p class="section-label">WHAT I WORK WITH</p>
-        <h2>My Skills</h2>
-
-        <div class="skills-container">
-            <span class="skill">Python</span>
-            <span class="skill">C</span>
-            <span class="skill">C++</span>
-            <span class="skill">HTML</span>
-            <span class="skill">CSS</span>
-            <span class="skill">JavaScript</span>
-            <span class="skill">Canva</span>
-            <span class="skill">MS Office</span>
-            <span class="skill">Problem Solving</span>
-            <span class="skill">Creative Thinking</span>
-            <span class="skill">Logical Thinking</span>
-            <span class="skill">Teamwork</span>
-        </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects">
-        <p class="section-label">MY WORK</p>
-        <h2>My Projects</h2>
-
-        <div class="projects-grid">
-
-            <!-- Smart Calculator -->
-            <div class="project-card">
-                <p class="project-number">PROJECT 01</p>
-
-                <h3>Smart Calculator</h3>
-
-                <p>
-                    A responsive calculator web application built
-                    using HTML, CSS, and JavaScript. It includes
-                    arithmetic operations, percentage calculations,
-                    keyboard support, and calculation history.
+                <p class="hero-description">
+                    I'm a curious student who enjoys exploring technology,
+                    learning new things and turning ideas into something useful.
+                    I'm currently building my skills in programming, web development
+                    and artificial intelligence, one project at a time.
                 </p>
 
-                <a
-                    class="btn"
-                    href="https://github.com/mdhasim0608-commits/CodeOrbit_SimpleCalculator"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                    View Calculator Project →
-                </a>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">Explore My Work</a>
+                    <a href="#contact" class="btn secondary-btn">Let's Connect</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/mdhasim0608-commits" target="_blank">GitHub</a>
+                    <a href="https://www.linkedin.com/in/mohammed-hasim-t-89a73037b/" target="_blank">LinkedIn</a>
+                    <a href="mailto:mdhasim0608@gmail.com">Email</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section">
+
+            <div class="section-heading">
+                <p class="section-label">GET TO KNOW ME</p>
+                <h2>About Me</h2>
             </div>
 
-            <!-- Personal Portfolio -->
-            <div class="project-card">
-                <p class="project-number">PROJECT 02</p>
-
-                <h3>Personal Portfolio Website</h3>
+            <div class="about-content">
 
                 <p>
-                    A responsive personal website created to showcase
-                    my education, skills, experience, and projects.
-                    It includes dark and light themes.
+                    I'm a second-year B.Tech student pursuing Artificial Intelligence
+                    and Data Science at Aalim Muhammed Salegh College of Engineering.
                 </p>
 
-                <a
-                    class="btn"
-                    href="https://github.com/mdhasim0608-commits/CodeOrbit_PersonalPortfolio"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                    View Portfolio Repository →
-                </a>
+                <p>
+                    I enjoy understanding how things work, solving problems and
+                    experimenting with new technologies. My interests include
+                    artificial intelligence, data science, programming and web development.
+                </p>
+
+                <p>
+                    Alongside my academics, I've explored creative design and promotional
+                    content work. I believe that learning comes from trying, making
+                    mistakes and improving with every experience.
+                </p>
+
+                <p>
+                    I'm still discovering where my interests will take me, but I'm
+                    always excited to learn, build and take on new challenges.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="section alternate-section">
+
+            <div class="section-heading">
+                <p class="section-label">MY ACADEMIC JOURNEY</p>
+                <h2>Education</h2>
             </div>
 
-        </div>
-    </section>
+            <div class="info-card">
 
-    <!-- Contact -->
-    <section id="contact">
-        <p class="section-label">LET'S CONNECT</p>
-        <h2>Contact Me</h2>
+                <h3>B.Tech – Artificial Intelligence and Data Science</h3>
 
-        <p>
-            I'm always interested in learning, connecting with people,
-            and exploring new opportunities.
-        </p>
+                <p>Aalim Muhammed Salegh College of Engineering</p>
 
-        <p>
-            Email:
-            <a href="mailto:mdhasim0608@gmail.com">
-                mdhasim0608@gmail.com
-            </a>
-        </p>
+                <p>Currently pursuing 2nd Year</p>
 
-        <p>
-            LinkedIn:
-            <a
-                href="https://www.linkedin.com/in/mohammed-hasim-t-89a73037b/"
-                target="_blank"
-                rel="noopener noreferrer">
-                Visit my LinkedIn
-            </a>
-        </p>
+                <span class="card-tag">Expected Graduation: 2029</span>
 
-        <p>
-            GitHub:
-            <a
-                href="https://github.com/mdhasim0608-commits"
-                target="_blank"
-                rel="noopener noreferrer">
-                Visit my GitHub Profile
-            </a>
-        </p>
-    </section>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="section">
+
+            <div class="section-heading">
+                <p class="section-label">WHAT I'VE BEEN LEARNING</p>
+                <h2>Experience</h2>
+            </div>
+
+            <div class="experience-grid">
+
+                <div class="info-card">
+
+                    <h3>Web Development Intern</h3>
+
+                    <p class="company">CodeOrbit Tech | December 2026</p>
+
+                    <p>
+                        Working on practical web development assignments using
+                        HTML, CSS and JavaScript while improving my understanding
+                        of website design and development.
+                    </p>
+
+                </div>
+
+                <div class="info-card">
+
+                    <h3>Design & Advertising Assistant</h3>
+
+                    <p class="company">Healthcare Clinic | Part-Time</p>
+
+                    <p>
+                        Created promotional designs and advertisements using Canva.
+                        Also explored AI-assisted ideas and content to support
+                        the clinic's marketing activities.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section alternate-section">
+
+            <div class="section-heading">
+                <p class="section-label">THINGS I'M WORKING WITH</p>
+                <h2>My Skills</h2>
+            </div>
+
+            <div class="skills-container">
+
+                <span>Python</span>
+                <span>C</span>
+                <span>C++</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Canva</span>
+                <span>MS Office</span>
+                <span>Problem Solving</span>
+                <span>Creative Thinking</span>
+                <span>Logical Thinking</span>
+                <span>Teamwork</span>
+
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+
+            <div class="section-heading">
+                <p class="section-label">WHAT I'VE BUILT</p>
+                <h2>My Projects</h2>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- Smart Calculator -->
+                <div class="project-card">
+
+                    <div class="project-number">01</div>
+
+                    <h3>Smart Calculator</h3>
+
+                    <p>
+                        A simple and responsive calculator built with HTML,
+                        CSS and JavaScript. It supports basic arithmetic,
+                        percentage calculations and keyboard input.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="https://github.com/mdhasim0608-commits"
+                       target="_blank"
+                       class="project-link">
+                        View on GitHub →
+                    </a>
+
+                    <p class="project-note">
+                        Calculator repository link will be updated after uploading Task 3.
+                    </p>
+
+                </div>
+
+                <!-- Personal Portfolio -->
+                <div class="project-card">
+
+                    <div class="project-number">02</div>
+
+                    <h3>Personal Portfolio Website</h3>
+
+                    <p>
+                        My personal portfolio website, created to introduce
+                        myself, share my skills and showcase my learning journey
+                        and projects.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="https://github.com/mdhasim0608-commits/CodeOrbit_PersonalPortfolio"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View on GitHub →
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section alternate-section">
+
+            <div class="section-heading">
+                <p class="section-label">LET'S CONNECT</p>
+                <h2>Get In Touch</h2>
+            </div>
+
+            <p class="contact-message">
+                Have an interesting idea, a project or an opportunity to share?
+                I'd be happy to connect, learn and exchange ideas.
+            </p>
+
+            <div class="contact-links">
+
+                <a href="mailto:mdhasim0608@gmail.com">
+                    mdhasim0608@gmail.com
+                </a>
+
+                <a href="https://www.linkedin.com/in/mohammed-hasim-t-89a73037b/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn Profile
+                </a>
+
+                <a href="https://github.com/mdhasim0608-commits"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub Profile
+                </a>
+
+            </div>
+        </section>
+
+    </main>
 
     <!-- Footer -->
     <footer>
+
+        <p>Designed and built with curiosity by Mohammed Hasim.</p>
+
         <p class="copyright">
-            © <span id="year">2026</span> Mohammed Hasim.
-            All Rights Reserved.
+            © <span id="year"></span> Mohammed Hasim. All Rights Reserved.
         </p>
+
     </footer>
 
     <script src="script.js"></script>

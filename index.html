@@ -5,89 +5,289 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My Little Calculator</title>
+    <title>Mohammed Hasim | Personal Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <main class="app">
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">MH.</div>
 
-        <header class="welcome">
-            <div>
-                <p class="greeting">A little help with the numbers ✨</p>
-                <h1>Hey there!</h1>
-                <p class="subtitle">
-                    Let's make some calculations.
-                </p>
-            </div>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-            <div class="avatar">😊</div>
-        </header>
+        <button id="theme-toggle" type="button" aria-label="Toggle theme">
+            🌙
+        </button>
+    </header>
 
-        <section class="calculator">
+    <!-- Home Section -->
+    <section id="home" class="hero">
 
-            <div class="display">
-                <p id="expression">Ready when you are</p>
+        <p class="section-label">WELCOME TO MY PORTFOLIO</p>
 
-                <div id="result">0</div>
-            </div>
+        <h1>Hi, I'm Mohammed Hasim</h1>
 
-            <div class="buttons">
+        <h2>Artificial Intelligence & Data Science Student</h2>
 
-                <button class="btn special" data-action="clear">AC</button>
-                <button class="btn special" data-action="delete">⌫</button>
-                <button class="btn special" data-action="percent">%</button>
-                <button class="btn operator" data-operator="/">÷</button>
+        <p>
+            I'm a curious and creative student who enjoys exploring
+            technology, learning new skills, and turning ideas into
+            practical projects. I'm always looking for opportunities
+            to grow, improve, and build something meaningful.
+        </p>
 
-                <button class="btn" data-number="7">7</button>
-                <button class="btn" data-number="8">8</button>
-                <button class="btn" data-number="9">9</button>
-                <button class="btn operator" data-operator="*">×</button>
+        <a href="#projects" class="project-link">
+            Explore My Projects
+        </a>
 
-                <button class="btn" data-number="4">4</button>
-                <button class="btn" data-number="5">5</button>
-                <button class="btn" data-number="6">6</button>
-                <button class="btn operator" data-operator="-">−</button>
+    </section>
 
-                <button class="btn" data-number="1">1</button>
-                <button class="btn" data-number="2">2</button>
-                <button class="btn" data-number="3">3</button>
-                <button class="btn operator" data-operator="+">+</button>
+    <!-- About Section -->
+    <section id="about" class="sections">
 
-                <button class="btn zero" data-number="0">0</button>
-                <button class="btn" data-action="decimal">.</button>
-                <button class="btn equals" data-action="equals">=</button>
+        <p class="section-label">GET TO KNOW ME</p>
 
-            </div>
+        <h2>About Me</h2>
 
-            <p id="message" class="message">
-                Take your time. No math stress here!
+        <div class="info-card">
+
+            <p>
+                I'm a second-year B.Tech Artificial Intelligence and
+                Data Science student at Aalim Muhammed Salegh College
+                of Engineering.
             </p>
 
-        </section>
+            <p>
+                I'm interested in Artificial Intelligence, Data Science,
+                Machine Learning, Software Development, and Web Development.
+                I enjoy solving problems, experimenting with new technologies,
+                and developing my technical and creative abilities.
+            </p>
 
-        <section class="history-section">
+            <p>
+                My goal is to continuously learn, gain practical experience,
+                and create projects that solve real-world problems.
+            </p>
 
-            <div class="history-heading">
-                <h2>Recent calculations</h2>
-                <button id="clear-history">Clear</button>
-            </div>
+        </div>
 
-            <div id="history">
-                <p class="empty-history">
-                    Your calculations will appear here.
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="sections">
+
+        <p class="section-label">MY ACADEMIC JOURNEY</p>
+
+        <h2>Education</h2>
+
+        <div class="info-card">
+
+            <h3>B.Tech – Artificial Intelligence and Data Science</h3>
+
+            <p>Aalim Muhammed Salegh College of Engineering</p>
+
+            <p>Currently pursuing 2nd Year</p>
+
+            <p>Expected Graduation: 2029</p>
+
+        </div>
+
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="sections">
+
+        <p class="section-label">WHAT I'VE BEEN DOING</p>
+
+        <h2>Experience</h2>
+
+        <div class="info-card">
+
+            <h3>Web Development Intern</h3>
+
+            <p>CodeOrbit Tech | December 2026</p>
+
+            <p>
+                Working on practical web development tasks using
+                HTML, CSS, and JavaScript while improving my
+                development and problem-solving skills.
+            </p>
+
+        </div>
+
+        <div class="info-card">
+
+            <h3>Design & Advertising Assistant (Part-Time)</h3>
+
+            <p>Healthcare Clinic</p>
+
+            <p>
+                Created visual designs and promotional advertisements
+                using Canva. Used AI-assisted ideas and creative content
+                to support marketing activities.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="sections">
+
+        <p class="section-label">WHAT I WORK WITH</p>
+
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+            <span>Python</span>
+            <span>C</span>
+            <span>C++</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Canva</span>
+            <span>MS Office</span>
+            <span>Problem Solving</span>
+            <span>Creative Thinking</span>
+            <span>Logical Thinking</span>
+            <span>Teamwork</span>
+
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="sections">
+
+        <p class="section-label">SOME THINGS I'VE BUILT</p>
+
+        <h2>My Projects</h2>
+
+        <div class="projects-grid">
+
+            <!-- Project 1: Smart Calculator -->
+            <div class="project-card">
+
+                <p class="project-number">PROJECT 01</p>
+
+                <h3>Smart Calculator</h3>
+
+                <p>
+                    A responsive calculator web application built using
+                    HTML, CSS, and JavaScript. It supports arithmetic
+                    operations, percentage calculations, keyboard input,
+                    and calculation history.
                 </p>
+
+                <a
+                    class="project-link"
+                    href="https://github.com/mdhasim0608-commits/CodeOrbit_SimpleCalculator"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    View Calculator Project →
+
+                </a>
+
             </div>
 
-        </section>
+            <!-- Project 2: Personal Portfolio -->
+            <div class="project-card">
 
-        <footer>
-            Made with a little bit of logic and a lot of ☕
-        </footer>
+                <p class="project-number">PROJECT 02</p>
 
-    </main>
+                <h3>Personal Portfolio Website</h3>
 
+                <p>
+                    A personal portfolio website created to showcase
+                    my education, skills, experience, and projects.
+                    Designed with responsive layouts and dark and
+                    light themes.
+                </p>
+
+                <a
+                    class="project-link"
+                    href="https://github.com/mdhasim0608-commits/CodeOrbit_PersonalPortfolio"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    View Portfolio Repository →
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="sections">
+
+        <p class="section-label">LET'S CONNECT</p>
+
+        <h2>Contact Me</h2>
+
+        <div class="info-card">
+
+            <p>
+                I'm always interested in learning, connecting with
+                people, and exploring new opportunities.
+            </p>
+
+            <div class="contact-links">
+
+                <a href="mailto:mdhasim0608@gmail.com">
+                    Email Me
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/mohammed-hasim-t-89a73037b/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    LinkedIn
+
+                </a>
+
+                <a
+                    href="https://github.com/mdhasim0608-commits"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    GitHub Profile
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="copyright">
+
+        <p>
+            © <span id="year"></span> Mohammed Hasim.
+            Built with curiosity and creativity.
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
     <script src="script.js"></script>
 
 </body>

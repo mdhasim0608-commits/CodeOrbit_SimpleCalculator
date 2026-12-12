@@ -4,86 +4,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A simple, responsive and user-friendly smart calculator.">
+
     <title>My Little Calculator</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <main class="calculator-container">
+    <main class="app">
 
-        <!-- Welcome Section -->
-        <header class="calculator-header">
-            <div class="avatar">🧮</div>
-            <p class="welcome-text">A little help with the numbers ✨</p>
-            <h1>Hey there!</h1>
-            <p>Let's calculate something together.</p>
+        <header class="welcome">
+            <div>
+                <p class="greeting">A little help with the numbers ✨</p>
+                <h1>Hey there!</h1>
+                <p class="subtitle">
+                    Let's make some calculations.
+                </p>
+            </div>
+
+            <div class="avatar">😊</div>
         </header>
 
-        <!-- Calculator -->
         <section class="calculator">
 
-            <!-- Display -->
             <div class="display">
-                <div id="expression" class="expression"></div>
-                <div id="result" class="result">0</div>
+                <p id="expression">Ready when you are</p>
+
+                <div id="result">0</div>
             </div>
 
-            <!-- Calculator Buttons -->
             <div class="buttons">
 
-                <button class="operator" data-action="clear">AC</button>
-                <button class="operator" data-action="delete">DEL</button>
-                <button class="operator" data-action="percent">%</button>
-                <button class="operator" data-value="/">÷</button>
+                <button class="btn special" data-action="clear">AC</button>
+                <button class="btn special" data-action="delete">⌫</button>
+                <button class="btn special" data-action="percent">%</button>
+                <button class="btn operator" data-operator="/">÷</button>
 
-                <button data-value="7">7</button>
-                <button data-value="8">8</button>
-                <button data-value="9">9</button>
-                <button class="operator" data-value="*">×</button>
+                <button class="btn" data-number="7">7</button>
+                <button class="btn" data-number="8">8</button>
+                <button class="btn" data-number="9">9</button>
+                <button class="btn operator" data-operator="*">×</button>
 
-                <button data-value="4">4</button>
-                <button data-value="5">5</button>
-                <button data-value="6">6</button>
-                <button class="operator" data-value="-">−</button>
+                <button class="btn" data-number="4">4</button>
+                <button class="btn" data-number="5">5</button>
+                <button class="btn" data-number="6">6</button>
+                <button class="btn operator" data-operator="-">−</button>
 
-                <button data-value="1">1</button>
-                <button data-value="2">2</button>
-                <button data-value="3">3</button>
-                <button class="operator" data-value="+">+</button>
+                <button class="btn" data-number="1">1</button>
+                <button class="btn" data-number="2">2</button>
+                <button class="btn" data-number="3">3</button>
+                <button class="btn operator" data-operator="+">+</button>
 
-                <button class="zero" data-value="0">0</button>
-                <button data-value=".">.</button>
-                <button class="equals" data-action="calculate">=</button>
+                <button class="btn zero" data-number="0">0</button>
+                <button class="btn" data-action="decimal">.</button>
+                <button class="btn equals" data-action="equals">=</button>
 
             </div>
+
+            <p id="message" class="message">
+                Take your time. No math stress here!
+            </p>
 
         </section>
 
-        <!-- Friendly Message -->
-        <p class="calculator-message">
-            Take your time. Numbers are easier when we do them one step at a time! 😊
-        </p>
-
-        <!-- Calculation History -->
         <section class="history-section">
+
             <div class="history-heading">
-                <h2>Recent Calculations</h2>
+                <h2>Recent calculations</h2>
                 <button id="clear-history">Clear</button>
             </div>
 
-            <ul id="history-list">
-                <li class="empty-history">Your calculations will appear here.</li>
-            </ul>
+            <div id="history">
+                <p class="empty-history">
+                    Your calculations will appear here.
+                </p>
+            </div>
+
         </section>
 
-    </main>
+        <footer>
+            Made with a little bit of logic and a lot of ☕
+        </footer>
 
-    <!-- Footer -->
-    <footer>
-        <p>Made with ❤️ for the CodeOrbit Tech Internship</p>
-    </footer>
+    </main>
 
     <script src="script.js"></script>
 

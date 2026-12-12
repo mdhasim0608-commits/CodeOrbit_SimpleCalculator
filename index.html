@@ -1,42 +1,41 @@
- 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>My Little Calculator</title>
-
+    <meta name="description" content="A simple and friendly Smart Calculator.">
+    <title>Smart Calculator | Mohammed Hasim</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <main class="app">
 
+        <!-- Welcome Section -->
         <header class="welcome">
             <div>
-                <p class="greeting">A little help with the numbers ✨</p>
+                <p class="greeting">A LITTLE HELP WITH NUMBERS ✨</p>
                 <h1>Hey there!</h1>
-                <p class="subtitle">
-                    Let's make some calculations.
-                </p>
+                <p class="subtitle">Let's calculate something together.</p>
             </div>
 
-            <div class="avatar">😊</div>
+            <div class="avatar">🧮</div>
         </header>
 
+        <!-- Calculator -->
         <section class="calculator">
 
             <div class="display">
-                <p id="expression">Ready when you are</p>
-
+                <div id="expression">Ready when you are</div>
                 <div id="result">0</div>
             </div>
 
             <div class="buttons">
 
                 <button class="btn special" data-action="clear">AC</button>
-                <button class="btn special" data-action="delete">⌫</button>
+                <button class="btn special" data-action="delete">DEL</button>
                 <button class="btn special" data-action="percent">%</button>
                 <button class="btn operator" data-operator="/">÷</button>
 
@@ -61,16 +60,18 @@
 
             </div>
 
-            <p id="message" class="message">
-                Take your time. No math stress here!
-            </p>
-
         </section>
 
+        <!-- Friendly Message -->
+        <p id="message" class="message">
+            Take your time. No math stress here!
+        </p>
+
+        <!-- History -->
         <section class="history-section">
 
             <div class="history-heading">
-                <h2>Recent calculations</h2>
+                <h2>Recent Calculations</h2>
                 <button id="clear-history">Clear</button>
             </div>
 
@@ -82,8 +83,9 @@
 
         </section>
 
+        <!-- Footer -->
         <footer>
-            Made with a little bit of logic and a lot of ☕
+            <p>Made with ❤️ by Mohammed Hasim</p>
         </footer>
 
     </main>
@@ -92,4 +94,3 @@
 
 </body>
 </html>
- 
